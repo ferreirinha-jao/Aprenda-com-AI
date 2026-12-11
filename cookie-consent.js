@@ -4,20 +4,19 @@
  * O QUE FAZ
  *  - Mostra um aviso com "Rejeitar", "Aceitar" e "Gerenciar" (Aceitar e Rejeitar têm o mesmo destaque).
  *  - Cookies de publicidade (Google AdSense) ficam DESLIGADOS por padrão.
- *  - O script do AdSense só é carregado depois que a pessoa aceita a categoria "Publicidade".
+ *  - O script do AdSense já carrega automaticamente no <head> de todas as páginas (para que o robô do AdSense o detecte).
+ *  - A inicialização dos slots de anúncio (adsbygoogle.push) só ocorre após o consentimento "Publicidade".
  *  - A escolha fica salva por 12 meses e pode ser alterada pelo link "Preferências de cookies" no rodapé.
  *
  * COMO ATIVAR O ADSENSE
- *  1) Quando o Google te passar o ID do editor (formato ca-pub-0000000000000000),
- *     cole abaixo em adsenseClient, entre as aspas.
- *  2) Só isso. Não cole o código do AdSense direto nas páginas, senão ele carrega
- *     antes do consentimento.
+ *  1) O script do AdSense já está no <head> de todas as páginas.
+ *  2) O ID do editor (ca-pub-3551366901630409) está configurado abaixo para referência.
  */
 (function () {
   'use strict';
 
   var CFG = {
-    adsenseClient: '',                  // ex.: 'ca-pub-1234567890123456'
+    adsenseClient: 'ca-pub-3551366901630409',                  // ex.: 'ca-pub-1234567890123456'
     storageKey: 'aa_cookie_consent_v1', // onde a escolha é guardada no navegador
     validDays: 365                      // depois disso, pergunta de novo
   };
@@ -52,20 +51,12 @@
   /* ---------- publicidade ---------- */
   function adsConfigured() { return /^ca-pub-\d{10,20}$/.test(CFG.adsenseClient); }
 
-  function loadAds() {
-    if (!adsConfigured() || window.__aaAdsLoaded) return;
-    window.__aaAdsLoaded = true;
-    var s = document.createElement('script');
-    s.async = true;
-    s.crossOrigin = 'anonymous';
-    s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + encodeURIComponent(CFG.adsenseClient);
-    s.onload = function () {
-      var slots = document.querySelectorAll('ins.adsbygoogle:not([data-adsbygoogle-status])');
-      for (var i = 0; i < slots.length; i++) {
-        try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (e) { /* ignora */ }
-      }
-    };
-    document.head.appendChild(s);
+  function initAdSlots() {
+    if (!adsConfigured()) return;
+    var slots = document.querySelectorAll('ins.adsbygoogle:not([data-adsbygoogle-status])');
+    for (var i = 0; i < slots.length; i++) {
+      try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (e) { /* ignora */ }
+    }
   }
 
   function clearAdCookies() {
@@ -81,10 +72,9 @@
 
   function applyConsent(state, previous) {
     if (state.ads) {
-      loadAds();
+      initAdSlots();
     } else if (previous && previous.ads) {
       clearAdCookies();
-      if (window.__aaAdsLoaded) { location.reload(); return; } // descarrega o script de anúncios
     }
     try {
       document.dispatchEvent(new CustomEvent('aa:consent', { detail: { ads: state.ads } }));

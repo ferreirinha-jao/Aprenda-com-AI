@@ -44,34 +44,42 @@
 		@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; } }
 	</style>
 	<script src="script.js" defer></script>
-  <link rel="icon" type="image/png" href="favicon.ico.png">
+	<link rel="icon" type="image/png" href="favicon.ico.png">
 <link rel="stylesheet" href="site-menu.css">
 </head>
 <body class="min-h-screen bg-ink text-paper antialiased">
 	<header>
-    <nav class="navbar">
-        <a href="index.html" class="logo">Aprenda com AI</a>
-        <ul class="nav-links">
-            <li><a href="index.html">Início</a></li>
-            <li><a href="comece-aqui.html">Comece Aqui</a></li>
-            <li><a href="artigos.html">Artigos</a></li>
-            <li><a href="biblioteca-de-prompts.html">Biblioteca de Prompts</a></li>
-            <li><a href="calculadora-ia.html">Calculadora de Impacto</a></li>
-            <li><a href="sobre.html">Sobre</a></li>
-            <li><a href="contato.html">Contato</a></li>
-        </ul>
-    </nav>
-</header>
+	    <nav class="navbar">
+	        <a href="index.html" class="logo">Aprenda com AI</a>
+	        <ul class="nav-links">
+	            <li><a href="index.html">Início</a></li>
+	            <li><a href="comece-aqui.html">Comece Aqui</a></li>
+	            <li><a href="artigos.html">Artigos</a></li>
+	            <li><a href="biblioteca-de-prompts.html">Biblioteca de Prompts</a></li>
+	            <li><a href="calculadora-ia.html">Calculadora de Impacto</a></li>
+	            <li><a href="sobre.html">Sobre</a></li>
+	            <li><a href="contato.html">Contato</a></li>
+	        </ul>
+	    </nav>
+	</header>
 	<main class="relative flex min-h-screen flex-col overflow-hidden">
 		<div class="technical-grid pointer-events-none absolute inset-0" aria-hidden="true"></div>
 
-		
+
 
 		<section class="relative z-10 mx-auto flex w-full max-w-7xl flex-1 flex-col gap-10 px-5 pb-16 pt-8 sm:px-10 lg:gap-12 lg:px-12 lg:pb-20 lg:pt-10">
 			<div class="max-w-3xl">
 				<p class="mb-5 flex items-center gap-3 font-mono text-[11px] uppercase tracking-[.16em] text-tech"><span class="h-px w-8 bg-tech"></span>Calculadora de custo de oportunidade</p>
 				<h1 class="max-w-3xl text-4xl font-extrabold leading-[1.06] tracking-tight text-white sm:text-5xl lg:text-[3.55rem]">Calculadora de Custo de Oportunidade da IA nos Negócios</h1>
 				<p class="mt-5 max-w-2xl text-base leading-7 text-muted sm:text-lg sm:leading-8">Ajuste o tamanho da equipe, as horas manuais e o setor. O dashboard transforma essas premissas em um cenário operacional mensal.</p>
+			</div>
+
+			<div class="max-w-3xl mt-10 border border-white/10 bg-panel/60 p-5 sm:p-7 lg:p-9" style="background: rgba(23, 27, 23, 0.85); border-radius: 12px;">
+				<p class="font-mono text-[10px] uppercase tracking-[.16em] text-tech mb-3">O que esta calculadora faz</p>
+				<p class="text-base leading-7 text-muted mb-4">Esta calculadora estima o custo mensal de tarefas manuais na sua operação e mostra o potencial de economia se uma parcela desse trabalho for automatizada com IA. Você informa: número de funcionários envolvidos, horas semanais em tarefas manuais por pessoa, setor (para contexto), custo médio de uma hora de trabalho (incluindo encargos) e qual parcela desse trabalho manual você considera automatizável. O resultado mostra: horas manuais por mês, custo operacional atual e potencial de economia no cenário selecionado.</p>
+				<p class="text-base leading-7 text-muted mb-4"><strong>Como usar:</strong> preencha os campos à esquerda com números realistas da sua operação. O gráfico à direita atualiza em tempo real. O controle "Parcela do trabalho manual a avaliar" é uma premissa do seu cenário — não um benchmark de mercado. Comece com 30% e ajuste conforme sua realidade.</p>
+				<p class="text-base leading-7 text-muted mb-4"><strong>Para quem serve:</strong> gestores de operações, donos de pequenos negócios, analistas de processos e freelancers que precisam quantificar o custo do trabalho manual antes de propor automação. Não é uma promessa de economia garantida — é uma estimativa baseada nas premissas que você informa.</p>
+				<p class="text-base leading-7 text-muted"><strong>Exemplo prático:</strong> equipe de 6 pessoas em logística, 4h/semana cada uma em tarefas manuais, custo hora R$ 35, parcela automatizável 30%. Resultado: ~520h/mês em trabalho manual, custo ~R$ 18.200/mês, potencial de economia ~R$ 5.460/mês se a automação cobrir 30% dessas horas. O custo de implementação (ferramentas, tempo, manutenção) deve ser subtraído dessa economia para saber o retorno líquido.</p>
 			</div>
 
 			<div class="grid w-full gap-5 lg:grid-cols-[.9fr_1.1fr] lg:items-stretch">
@@ -82,54 +90,54 @@
 					</div>
 
 					<form id="opportunity-calculator" class="space-y-5">
-					<div class="space-y-5">
-						<div>
-							<label for="employee-count" class="mb-2 block text-sm font-semibold leading-6 text-paper">Número de funcionários na operação</label>
-							<input id="employee-count" class="number-input min-h-14 w-full rounded-md border border-white/15 bg-ink px-4 text-lg font-semibold text-white outline-none transition placeholder:text-white/30 focus:border-tech focus:ring-2 focus:ring-tech/20" type="number" inputmode="numeric" min="1" max="100000" step="1" value="6" required aria-describedby="employee-hint">
-							<p id="employee-hint" class="mt-2 text-xs leading-5 text-muted">Pessoas que participam das tarefas avaliadas.</p>
-						</div>
-
-						<div>
-							<label for="manual-hours" class="mb-2 block text-sm font-semibold leading-6 text-paper">Horas em tarefas manuais por funcionário/semana</label>
-							<div class="relative">
-								<input id="manual-hours" class="number-input min-h-14 w-full rounded-md border border-white/15 bg-ink px-4 pr-20 text-lg font-semibold text-white outline-none transition placeholder:text-white/30 focus:border-tech focus:ring-2 focus:ring-tech/20" type="number" inputmode="decimal" min="0.1" max="168" step="0.1" value="4" required aria-describedby="hours-hint">
-								<span class="pointer-events-none absolute inset-y-0 right-4 flex items-center font-mono text-xs text-muted">h / semana</span>
+						<div class="space-y-5">
+							<div>
+								<label for="employee-count" class="mb-2 block text-sm font-semibold leading-6 text-paper">Número de funcionários na operação</label>
+								<input id="employee-count" class="number-input min-h-14 w-full rounded-md border border-white/15 bg-ink px-4 text-lg font-semibold text-white outline-none transition placeholder:text-white/30 focus:border-tech focus:ring-2 focus:ring-tech/20" type="number" inputmode="numeric" min="1" max="100000" step="1" value="6" required aria-describedby="employee-hint">
+								<p id="employee-hint" class="mt-2 text-xs leading-5 text-muted">Pessoas que participam das tarefas avaliadas.</p>
 							</div>
-							<p id="hours-hint" class="mt-2 text-xs leading-5 text-muted">Informe uma média por pessoa. O total da equipe é calculado automaticamente.</p>
-						</div>
 
-						<div>
-							<label for="business-sector" class="mb-2 block text-sm font-semibold leading-6 text-paper">Setor da empresa</label>
-							<select id="business-sector" class="min-h-14 w-full rounded-md border border-white/15 bg-ink px-4 text-sm text-white outline-none transition focus:border-tech focus:ring-2 focus:ring-tech/20" required>
-								<option value="Logística" selected>Logística</option>
-								<option value="Atendimento/Vendas">Atendimento/Vendas</option>
-								<option value="Administrativo/Processos">Administrativo/Processos</option>
-								<option value="Outro">Outro</option>
-							</select>
-						</div>
-
-						<div>
-							<div class="mb-2 flex items-baseline justify-between gap-3">
-								<label for="hourly-cost" class="text-sm font-semibold leading-6 text-paper">Custo médio de uma hora de trabalho</label>
-								<span class="shrink-0 font-mono text-xs text-muted">R$ / h</span>
+							<div>
+								<label for="manual-hours" class="mb-2 block text-sm font-semibold leading-6 text-paper">Horas em tarefas manuais por funcionário/semana</label>
+								<div class="relative">
+									<input id="manual-hours" class="number-input min-h-14 w-full rounded-md border border-white/15 bg-ink px-4 pr-20 text-lg font-semibold text-white outline-none transition placeholder:text-white/30 focus:border-tech focus:ring-2 focus:ring-tech/20" type="number" inputmode="decimal" min="0.1" max="168" step="0.1" value="4" required aria-describedby="hours-hint">
+									<span class="pointer-events-none absolute inset-y-0 right-4 flex items-center font-mono text-xs text-muted">h / semana</span>
+								</div>
+								<p id="hours-hint" class="mt-2 text-xs leading-5 text-muted">Informe uma média por pessoa. O total da equipe é calculado automaticamente.</p>
 							</div>
-							<input id="hourly-cost" class="number-input min-h-14 w-full rounded-md border border-white/15 bg-ink px-4 text-lg font-semibold text-white outline-none transition placeholder:text-white/30 focus:border-tech focus:ring-2 focus:ring-tech/20" type="number" inputmode="decimal" min="0.01" step="0.01" value="35" required aria-describedby="hourly-hint">
-							<p id="hourly-hint" class="mt-2 text-xs leading-5 text-muted">Valor inicial de exemplo. Ajuste para refletir o custo interno aproximado, incluindo encargos e estrutura.</p>
-						</div>
 
-						<div>
-							<div class="mb-2 flex items-center justify-between gap-4">
-								<label for="automation-share" class="text-sm font-semibold text-paper">Parcela do trabalho manual a avaliar como automatizável</label>
-								<output id="automation-share-value" class="min-w-12 text-right font-mono text-sm text-lime" for="automation-share">30%</output>
+							<div>
+								<label for="business-sector" class="mb-2 block text-sm font-semibold leading-6 text-paper">Setor da empresa</label>
+								<select id="business-sector" class="min-h-14 w-full rounded-md border border-white/15 bg-ink px-4 text-sm text-white outline-none transition focus:border-tech focus:ring-2 focus:ring-tech/20" required>
+									<option value="Logística" selected>Logística</option>
+									<option value="Atendimento/Vendas">Atendimento/Vendas</option>
+									<option value="Administrativo/Processos">Administrativo/Processos</option>
+									<option value="Outro">Outro</option>
+								</select>
 							</div>
-							<input id="automation-share" class="h-2 w-full cursor-pointer accent-lime" type="range" min="0" max="100" step="5" value="30" aria-describedby="automation-hint">
-							<p id="automation-hint" class="mt-2 text-xs leading-5 text-muted">Premissa ajustável do seu cenário, não um benchmark de mercado.</p>
-						</div>
-					</div>
 
-					<p id="calculation-error" class="mt-4 min-h-5 text-sm text-rose-300" role="alert" aria-live="polite"></p>
-					<button class="mt-2 inline-flex min-h-14 w-full items-center justify-center gap-3 rounded-md bg-lime px-5 py-4 text-sm font-extrabold text-ink transition hover:bg-[#e4ff83] focus:outline-none focus:ring-2 focus:ring-lime focus:ring-offset-2 focus:ring-offset-panel active:translate-y-px" type="submit">Atualizar dashboard <span aria-hidden="true">↗</span></button>
-					  </form>
+							<div>
+								<div class="mb-2 flex items-baseline justify-between gap-3">
+									<label for="hourly-cost" class="text-sm font-semibold leading-6 text-paper">Custo médio de uma hora de trabalho</label>
+									<span class="shrink-0 font-mono text-xs text-muted">R$ / h</span>
+								</div>
+								<input id="hourly-cost" class="number-input min-h-14 w-full rounded-md border border-white/15 bg-ink px-4 text-lg font-semibold text-white outline-none transition placeholder:text-white/30 focus:border-tech focus:ring-2 focus:ring-tech/20" type="number" inputmode="decimal" min="0.01" step="0.01" value="35" required aria-describedby="hourly-hint">
+								<p id="hourly-hint" class="mt-2 text-xs leading-5 text-muted">Valor inicial de exemplo. Ajuste para refletir o custo interno aproximado, incluindo encargos e estrutura.</p>
+							</div>
+
+							<div>
+								<div class="mb-2 flex items-center justify-between gap-4">
+									<label for="automation-share" class="text-sm font-semibold text-paper">Parcela do trabalho manual a avaliar como automatizável</label>
+									<output id="automation-share-value" class="min-w-12 text-right font-mono text-sm text-lime" for="automation-share">30%</output>
+								</div>
+								<input id="automation-share" class="h-2 w-full cursor-pointer accent-lime" type="range" min="0" max="100" step="5" value="30" aria-describedby="automation-hint">
+								<p id="automation-hint" class="mt-2 text-xs leading-5 text-muted">Premissa ajustável do seu cenário, não um benchmark de mercado.</p>
+							</div>
+						</div>
+
+						<p id="calculation-error" class="mt-4 min-h-5 text-sm text-rose-300" role="alert" aria-live="polite"></p>
+						<button class="mt-2 inline-flex min-h-14 w-full items-center justify-center gap-3 rounded-md bg-lime px-5 py-4 text-sm font-extrabold text-ink transition hover:bg-[#e4ff83] focus:outline-none focus:ring-2 focus:ring-lime focus:ring-offset-2 focus:ring-offset-panel active:translate-y-px" type="submit">Atualizar dashboard <span aria-hidden="true">↗</span></button>
+						  </form>
 
 				</div>
 
@@ -185,6 +193,12 @@
 
 		<footer class="relative z-10 flex flex-col gap-2 border-t border-white/10 px-5 py-5 font-mono text-[10px] text-muted sm:flex-row sm:items-center sm:justify-between sm:px-10 lg:px-16">
 			<span>© 2026 Aprenda com AI</span>
+			<div class="flex flex-wrap gap-4">
+				<a class="transition hover:text-tech" href="sobre.html">Sobre</a>
+				<a class="transition hover:text-tech" href="contato.html">Contato</a>
+				<a class="transition hover:text-tech" href="politica-de-privacidade.html">Política de Privacidade</a>
+				<a class="transition hover:text-tech" href="termos-de-uso.html">Termos de Uso</a>
+			</div>
 			<a class="transition hover:text-tech" href="index.html">Voltar ao site <span aria-hidden="true">↗</span></a>
 		</footer>
 	</main>
@@ -194,7 +208,7 @@
 		const employeeCountInput = document.querySelector('#employee-count');
 		const manualHoursInput = document.querySelector('#manual-hours');
 		const sectorSelect = document.querySelector('#business-sector');
-		const hourlyCostInput = document.querySelector('#hourly-cost');
+		const hourlyCostInput = document.query.querySelector('#hourly-cost');
 		const automationShareInput = document.querySelector('#automation-share');
 		const automationShareValue = document.querySelector('#automation-share-value');
 		const resultPanel = document.querySelector('#opportunity-result');
@@ -271,7 +285,7 @@
 
 		calculateOpportunity();
 	</script>
-<script src="cookie-consent.js" defer></script>
-<script src="site-menu.js" defer></script>
+	<script src="cookie-consent.js" defer></script>
+	<script src="site-menu.js" defer></script>
 </body>
 </html>

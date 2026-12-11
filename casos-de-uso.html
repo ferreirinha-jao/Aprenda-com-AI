@@ -41,6 +41,14 @@
 		@keyframes case-enter { from { opacity: .4; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
 		@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; } }
 	</style>
+	<link rel="stylesheet" href="style.css">
+	<style>
+	  .sector-grid { background-image: linear-gradient(rgba(255,255,255,.02) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.02) 1px, transparent 1px); background-size: 42px 42px; mask-image: linear-gradient(to bottom, black, transparent 88%); }
+	  .sector-button[aria-pressed="true"] { border-color: rgba(98,216,242,.62); background: rgba(98,216,242,.09); color: #fff; box-shadow: inset 0 0 0 1px rgba(98,216,242,.12); }
+	  .case-content { animation: case-enter .3s ease-out both; }
+	  @keyframes case-enter { from { opacity: .4; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+	  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; } }
+	</style>
   <link rel="icon" type="image/png" href="favicon.ico.png">
 <link rel="stylesheet" href="site-menu.css">
 </head>
@@ -69,6 +77,14 @@
 				<p class="mt-5 max-w-2xl text-sm leading-7 text-quiet sm:text-base sm:leading-8">Escolha uma área e veja um cenário prático: o gargalo tradicional, uma forma de usar IA e os passos iniciais para testar a ideia na sua operação.</p>
 			</div>
 
+			<div class="max-w-3xl mt-10 border border-white/10 bg-surface/60 p-5 sm:p-7 lg:p-9" style="background: rgba(23, 28, 26, 0.85); border-radius: 12px;">
+				<p class="font-mono text-[10px] uppercase tracking-[.16em] text-signal mb-3">O que esta página faz</p>
+				<p class="text-sm leading-7 text-quiet mb-4">Este simulador apresenta quatro cenários práticos de aplicação de IA em setores comuns de pequenos e médios negócios. Cada caso mostra: o problema real que a equipe enfrenta hoje, uma forma concreta de usar IA para resolver (ou apoiar a resolução) e o primeiro experimento recomendado para validar a ideia antes de investir tempo e dinheiro em automação.</p>
+				<p class="text-sm leading-7 text-quiet mb-4"><strong>Como usar:</strong> clique em um dos quatro botões de setor (Logística, Vendas, Manufatura, Administrativo) e veja o caso correspondente. O botão "Aprender o passo a passo" leva a um artigo do site com o guia detalhado.</p>
+				<p class="text-sm leading-7 text-quiet mb-4"><strong>Para quem serve:</strong> donos de pequenos negócios, gestores de operações, analistas de processos e freelancers que querem propor automação com pé no chão. Não há promessa de resultado garantido — cada caso é um ponto de partida para testar com seus próprios dados e regras de negócio.</p>
+				<p class="text-sm leading-7 text-quiet"><strong>Exemplo prático:</strong> no setor "Logística e Estoque", o caso mostra como um modelo pode combinar histórico de pedidos, níveis de estoque e prazos para sugerir o que repor e em que ordem entregar. O primeiro experimento recomendado é testar com uma planilha limpa de 50 SKUs, comparar a recomendação com o processo atual e só então decidir se vale automatizar.</p>
+			</div>
+
 			<section class="mt-9" aria-label="Selecionar setor do negócio">
 				<div class="grid grid-cols-1 gap-2 sm:grid-cols-2 xl:grid-cols-4" role="group" aria-label="Setores de negócio">
 					<button class="sector-button flex min-h-16 items-center gap-3 border border-white/10 bg-surface/70 px-4 py-3 text-left text-sm font-semibold text-quiet transition hover:border-signal/40 hover:text-white focus:outline-none focus:ring-2 focus:ring-signal" type="button" data-sector="logistics" aria-pressed="true"><span class="font-mono text-[10px] text-signal">01</span>Logística e Estoque</button>
@@ -90,7 +106,6 @@
 						<h3 id="problem-title" class="mt-4 text-lg font-bold text-white">Decisões reativas sobre estoque e entregas</h3>
 						<p id="problem-copy" class="mt-3 text-sm leading-7 text-quiet">A equipe cruza planilhas manualmente para prever reposição e organizar rotas. Mudanças de demanda, atrasos e dados desatualizados podem gerar retrabalho, falta de itens ou deslocamentos pouco eficientes.</p>
 					</article>
-
 					<article class="border border-emerald-300/20 bg-emerald-400/[.055] p-5 sm:p-6">
 						<p class="flex items-center gap-2 font-mono text-[9px] uppercase tracking-[.16em] text-emerald-200"><span class="h-2 w-2 bg-emerald-300"></span>Solução com IA</p>
 						<h3 id="solution-title" class="mt-4 text-lg font-bold text-white">Priorize reposição e sugira rotas</h3>
@@ -166,7 +181,7 @@
 			setText('#solution-copy', sectorCase.solution);
 			setText('#first-step', sectorCase.firstStep);
 			document.querySelector('#case-panel > div:first-of-type > span').textContent = sectorCase.label;
-			document.querySelector('#case-cta').href = sectorCase.href;
+			document.queryencer('#case-cta').href = sectorCase.href;
 
 			sectorButtons.forEach((button) => button.setAttribute('aria-pressed', String(button.dataset.sector === sectorKey)));
 			casePanel.classList.remove('case-content');
@@ -175,7 +190,7 @@
 
 		sectorButtons.forEach((button) => button.addEventListener('click', () => selectSector(button.dataset.sector)));
 	</script>
-<script src="cookie-consent.js" defer></script>
-<script src="site-menu.js" defer></script>
+	<script src="cookie-consent.js" defer></script>
+	<script src="site-menu.js" defer></script>
 </body>
 </html>

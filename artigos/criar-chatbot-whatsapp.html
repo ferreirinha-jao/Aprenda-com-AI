@@ -1,12 +1,12 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Como criar um chatbot para WhatsApp com IA — Aprenda com AI</title>
-  <meta name="description" content="Aprenda a criar um chatbot para WhatsApp usando n8n, Evolution API e ChatGPT. Automatize atendimento, qualificação de leads e respostas 24 horas por dia." />
-  <meta property="og:title" content="Como criar um chatbot para WhatsApp com IA — Aprenda com AI" />
-  <meta property="og:description" content="Crie um chatbot para WhatsApp com n8n, Evolution API e ChatGPT. Atendimento automático, qualificação de leads e respostas com IA." />
+  <title>Como criar um chatbot para WhatsApp com IA â€” Aprenda com AI</title>
+  <meta name="description" content="Aprenda a criar um chatbot para WhatsApp usando n8n, Evolution API e ChatGPT. Automatize atendimento, qualificaÃ§Ã£o de leads e respostas 24 horas por dia." />
+  <meta property="og:title" content="Como criar um chatbot para WhatsApp com IA â€” Aprenda com AI" />
+  <meta property="og:description" content="Crie um chatbot para WhatsApp com n8n, Evolution API e ChatGPT. Atendimento automÃ¡tico, qualificaÃ§Ã£o de leads e respostas com IA." />
   <meta property="og:type" content="article" />
   <meta property="og:url" content="https://aprendacomai.com/artigos/criar-chatbot-whatsapp.html" />
   <link rel="canonical" href="https://aprendacomai.com/artigos/criar-chatbot-whatsapp.html" />
@@ -314,7 +314,7 @@
 <nav class="nav">
   <a href="../index.html" class="nav-logo">Aprenda com AI</a>
   <div class="nav-links">
-    <a href="../index.html">Início</a>
+    <a href="../index.html">InÃ­cio</a>
     <a href="../comece-aqui.html">Comece Aqui</a>
     <a href="../artigos.html">Artigos</a>
     <a href="../biblioteca-de-prompts.html">Biblioteca de Prompts</a>
@@ -337,6 +337,8 @@
   <header class="article-hero">
     <span class="article-badge">Tutoriais</span>
     <h1>Como criar um <em>chatbot para WhatsApp</em> com IA do zero</h1>
+      <p>Por João Almeida Â· 30 set 2026</p>
+
     <div class="article-meta">
       <span>Ferramentas: n8n, Evolution API, ChatGPT</span>
     </div>
@@ -345,48 +347,48 @@
   <!-- BODY -->
   <main class="article-body">
 
-    <p>WhatsApp é o canal de comunicação mais usado no Brasil — e também onde a maioria das pequenas empresas perde leads por demorar para responder ou não ter processo de atendimento. Um chatbot com IA resolve isso: responde na hora, qualifica o lead e só transfere para o humano quando necessário.</p>
+    <p>WhatsApp Ã© o canal de comunicaÃ§Ã£o mais usado no Brasil â€” e tambÃ©m onde a maioria das pequenas empresas perde leads por demorar para responder ou nÃ£o ter processo de atendimento. Um chatbot com IA resolve isso: responde na hora, qualifica o lead e sÃ³ transfere para o humano quando necessÃ¡rio.</p>
 
-    <p>Neste artigo você vai entender as opções disponíveis, a stack técnica mais usada por freelancers brasileiros e como montar um bot funcional do zero.</p>
+    <p>Neste artigo vocÃª vai entender as opÃ§Ãµes disponÃ­veis, a stack tÃ©cnica mais usada por freelancers brasileiros e como montar um bot funcional do zero.</p>
 
     <h2>O que um chatbot de WhatsApp pode fazer</h2>
 
-    <p>Antes de entrar na técnica, vale entender o que faz sentido automatizar — e o que ainda precisa de atendimento humano.</p>
+    <p>Antes de entrar na tÃ©cnica, vale entender o que faz sentido automatizar â€” e o que ainda precisa de atendimento humano.</p>
 
     <div class="tool-grid">
       <div class="tool-card">
         <div class="tool-name">Atendimento 24/7</div>
-        <div class="tool-tags"><span class="tool-tag free">Automático</span></div>
-        <p>Responde mensagens fora do horário comercial com informações sobre produtos, preços, endereço e funcionamento.</p>
+        <div class="tool-tags"><span class="tool-tag free">AutomÃ¡tico</span></div>
+        <p>Responde mensagens fora do horÃ¡rio comercial com informaÃ§Ãµes sobre produtos, preÃ§os, endereÃ§o e funcionamento.</p>
       </div>
       <div class="tool-card">
-        <div class="tool-name">Qualificação de leads</div>
-        <div class="tool-tags"><span class="tool-tag free">Automático</span></div>
-        <p>Faz perguntas para entender a necessidade, orçamento e urgência antes de repassar para o time comercial.</p>
+        <div class="tool-name">QualificaÃ§Ã£o de leads</div>
+        <div class="tool-tags"><span class="tool-tag free">AutomÃ¡tico</span></div>
+        <p>Faz perguntas para entender a necessidade, orÃ§amento e urgÃªncia antes de repassar para o time comercial.</p>
       </div>
       <div class="tool-card">
         <div class="tool-name">Agendamento</div>
-        <div class="tool-tags"><span class="tool-tag free">Automático</span></div>
-        <p>Verifica disponibilidade e confirma horários diretamente no WhatsApp, integrado ao Google Calendar ou Calendly.</p>
+        <div class="tool-tags"><span class="tool-tag free">AutomÃ¡tico</span></div>
+        <p>Verifica disponibilidade e confirma horÃ¡rios diretamente no WhatsApp, integrado ao Google Calendar ou Calendly.</p>
       </div>
       <div class="tool-card">
         <div class="tool-name">FAQ inteligente</div>
-        <div class="tool-tags"><span class="tool-tag free">Automático</span></div>
-        <p>Responde perguntas frequentes com base em uma base de conhecimento específica do negócio.</p>
+        <div class="tool-tags"><span class="tool-tag free">AutomÃ¡tico</span></div>
+        <p>Responde perguntas frequentes com base em uma base de conhecimento especÃ­fica do negÃ³cio.</p>
       </div>
       <div class="tool-card">
-        <div class="tool-name">Follow-up automático</div>
-        <div class="tool-tags"><span class="tool-tag free">Automático</span></div>
-        <p>Envia sequência de mensagens para leads que não responderam ou clientes que precisam de retorno.</p>
+        <div class="tool-name">Follow-up automÃ¡tico</div>
+        <div class="tool-tags"><span class="tool-tag free">AutomÃ¡tico</span></div>
+        <p>Envia sequÃªncia de mensagens para leads que nÃ£o responderam ou clientes que precisam de retorno.</p>
       </div>
       <div class="tool-card">
         <div class="tool-name">Triagem para humano</div>
-        <div class="tool-tags"><span class="tool-tag paid">Híbrido</span></div>
+        <div class="tool-tags"><span class="tool-tag paid">HÃ­brido</span></div>
         <p>Identifica quando a conversa precisa de atendimento especializado e transfere para o atendente certo com contexto.</p>
       </div>
     </div>
 
-    <h2>As três abordagens para criar um bot no WhatsApp</h2>
+    <h2>As trÃªs abordagens para criar um bot no WhatsApp</h2>
 
     <div class="table-wrap">
       <table>
@@ -403,21 +405,21 @@
           <tr>
             <td>Plataformas prontas</td>
             <td>ManyChat, Kommo, Take Blip</td>
-            <td class="td-mid">R$ 150–800/mês</td>
+            <td class="td-mid">R$ 150â€“800/mÃªs</td>
             <td class="td-good">Baixa</td>
-            <td>Quem não quer codar nada</td>
+            <td>Quem nÃ£o quer codar nada</td>
           </tr>
           <tr>
-            <td>No-code + API não oficial</td>
+            <td>No-code + API nÃ£o oficial</td>
             <td>n8n + Evolution API</td>
-            <td class="td-good">R$ 30–80/mês</td>
-            <td class="td-mid">Média</td>
+            <td class="td-good">R$ 30â€“80/mÃªs</td>
+            <td class="td-mid">MÃ©dia</td>
             <td>Freelancers e automadores</td>
           </tr>
           <tr>
             <td>WhatsApp Business API oficial</td>
-            <td>Meta + n8n ou código</td>
-            <td class="td-mid">Variável por mensagem</td>
+            <td>Meta + n8n ou cÃ³digo</td>
+            <td class="td-mid">VariÃ¡vel por mensagem</td>
             <td class="td-bad">Alta</td>
             <td>Empresas com volume alto</td>
           </tr>
@@ -425,40 +427,40 @@
       </table>
     </div>
 
-    <p>Para quem está começando ou montando bots para clientes pequenos, a combinação <strong>n8n + Evolution API</strong> é a mais popular no Brasil: barata, flexível e sem depender de aprovação da Meta.</p>
+    <p>Para quem estÃ¡ comeÃ§ando ou montando bots para clientes pequenos, a combinaÃ§Ã£o <strong>n8n + Evolution API</strong> Ã© a mais popular no Brasil: barata, flexÃ­vel e sem depender de aprovaÃ§Ã£o da Meta.</p>
 
     <div class="callout warn">
       <div class="callout-title">Aviso importante</div>
-      <p>A Evolution API usa a sessão do WhatsApp Web, não a API oficial da Meta. O número pode ser banido se o uso for muito agressivo (mensagens em massa, comportamento de spam). Use com moderação e sempre com opt-in dos contatos.</p>
+      <p>A Evolution API usa a sessÃ£o do WhatsApp Web, nÃ£o a API oficial da Meta. O nÃºmero pode ser banido se o uso for muito agressivo (mensagens em massa, comportamento de spam). Use com moderaÃ§Ã£o e sempre com opt-in dos contatos.</p>
     </div>
 
-    <h2>A stack técnica: n8n + Evolution API + ChatGPT</h2>
+    <h2>A stack tÃ©cnica: n8n + Evolution API + ChatGPT</h2>
 
     <div class="stack-box">
-      <h4>Como as peças se encaixam</h4>
+      <h4>Como as peÃ§as se encaixam</h4>
       <div class="stack-row">
-        <span class="stack-label">Usuário</span>
+        <span class="stack-label">UsuÃ¡rio</span>
         <div class="stack-item">Mensagem no WhatsApp</div>
       </div>
-      <div class="stack-arrow">↓</div>
+      <div class="stack-arrow">â†“</div>
       <div class="stack-row">
         <span class="stack-label">Receptor</span>
-        <div class="stack-item">Evolution API — recebe e envia mensagens</div>
+        <div class="stack-item">Evolution API â€” recebe e envia mensagens</div>
       </div>
-      <div class="stack-arrow">↓</div>
+      <div class="stack-arrow">â†“</div>
       <div class="stack-row">
         <span class="stack-label">Orquestrador</span>
-        <div class="stack-item">n8n — processa, decide, integra com outros sistemas</div>
+        <div class="stack-item">n8n â€” processa, decide, integra com outros sistemas</div>
       </div>
-      <div class="stack-arrow">↓</div>
+      <div class="stack-arrow">â†“</div>
       <div class="stack-row">
         <span class="stack-label">Inteligencia</span>
-        <div class="stack-item">ChatGPT / Claude — gera respostas em linguagem natural</div>
+        <div class="stack-item">ChatGPT / Claude â€” gera respostas em linguagem natural</div>
       </div>
-      <div class="stack-arrow">↓</div>
+      <div class="stack-arrow">â†“</div>
       <div class="stack-row">
         <span class="stack-label">Resposta</span>
-        <div class="stack-item">Evolution API — envia resposta para o usuário</div>
+        <div class="stack-item">Evolution API â€” envia resposta para o usuÃ¡rio</div>
       </div>
     </div>
 
@@ -469,79 +471,79 @@
         <div class="step-num">1</div>
         <div class="step-content">
           <h4>Suba a Evolution API</h4>
-          <p>A forma mais fácil é via Railway ou Render (ambos têm plano gratuito para começar). O repositório oficial tem um botão de deploy com 1 clique. Após subir, acesse o painel e crie uma instância.</p>
+          <p>A forma mais fÃ¡cil Ã© via Railway ou Render (ambos tÃªm plano gratuito para comeÃ§ar). O repositÃ³rio oficial tem um botÃ£o de deploy com 1 clique. ApÃ³s subir, acesse o painel e crie uma instÃ¢ncia.</p>
         </div>
       </div>
       <div class="step-card">
         <div class="step-num">2</div>
         <div class="step-content">
-          <h4>Conecte o número de WhatsApp</h4>
-          <p>Na Evolution API, gere o QR Code e escancie com o WhatsApp do número que será usado pelo bot. Recomendado: use um chip dedicado, separado do WhatsApp pessoal.</p>
+          <h4>Conecte o nÃºmero de WhatsApp</h4>
+          <p>Na Evolution API, gere o QR Code e escancie com o WhatsApp do nÃºmero que serÃ¡ usado pelo bot. Recomendado: use um chip dedicado, separado do WhatsApp pessoal.</p>
         </div>
       </div>
       <div class="step-card">
         <div class="step-num">3</div>
         <div class="step-content">
           <h4>Configure o Webhook no n8n</h4>
-          <p>No n8n, crie um novo workflow com um nó Webhook. Copie a URL gerada e configure na Evolution API para que cada mensagem recebida dispare esse webhook.</p>
+          <p>No n8n, crie um novo workflow com um nÃ³ Webhook. Copie a URL gerada e configure na Evolution API para que cada mensagem recebida dispare esse webhook.</p>
         </div>
       </div>
       <div class="step-card">
         <div class="step-num">4</div>
         <div class="step-content">
           <h4>Processe a mensagem recebida</h4>
-          <p>O webhook vai receber um JSON com os dados da mensagem. Extraia o número de quem mandou, o texto e a instância. Filtre para ignorar mensagens do próprio bot (echo).</p>
+          <p>O webhook vai receber um JSON com os dados da mensagem. Extraia o nÃºmero de quem mandou, o texto e a instÃ¢ncia. Filtre para ignorar mensagens do prÃ³prio bot (echo).</p>
         </div>
       </div>
       <div class="step-card">
         <div class="step-num">5</div>
         <div class="step-content">
           <h4>Envie para o ChatGPT com contexto</h4>
-          <p>Use o nó OpenAI (ou HTTP Request para a API) e passe a mensagem com um system prompt que define a personalidade e o conhecimento do bot. Inclua o histórico de conversa para o bot ter memória.</p>
+          <p>Use o nÃ³ OpenAI (ou HTTP Request para a API) e passe a mensagem com um system prompt que define a personalidade e o conhecimento do bot. Inclua o histÃ³rico de conversa para o bot ter memÃ³ria.</p>
         </div>
       </div>
       <div class="step-card">
         <div class="step-num">6</div>
         <div class="step-content">
           <h4>Envie a resposta de volta</h4>
-          <p>Com a resposta do ChatGPT em mãos, faça um HTTP Request para a Evolution API com o endpoint de envio de mensagem, passando o número do destinatário e o texto gerado.</p>
+          <p>Com a resposta do ChatGPT em mÃ£os, faÃ§a um HTTP Request para a Evolution API com o endpoint de envio de mensagem, passando o nÃºmero do destinatÃ¡rio e o texto gerado.</p>
         </div>
       </div>
     </div>
 
-    <h2>O system prompt faz toda a diferença</h2>
+    <h2>O system prompt faz toda a diferenÃ§a</h2>
 
-    <p>O comportamento do bot depende diretamente do prompt de sistema. Um prompt mal feito resulta num bot que inventa informações, foge do assunto ou responde de forma estranha.</p>
+    <p>O comportamento do bot depende diretamente do prompt de sistema. Um prompt mal feito resulta num bot que inventa informaÃ§Ãµes, foge do assunto ou responde de forma estranha.</p>
 
     <div class="prompt-box">
       <div class="prompt-header">
-        <span class="prompt-label">System prompt — Bot de atendimento para clínica</span>
+        <span class="prompt-label">System prompt â€” Bot de atendimento para clÃ­nica</span>
         <button class="copy-btn" onclick="navigator.clipboard.writeText(this.closest('.prompt-box').querySelector('.prompt-body').textContent.trim())">Copiar</button>
       </div>
-      <div class="prompt-body">Você é a assistente virtual da [Nome da Clínica], uma clínica de [especialidade] localizada em [cidade].
+      <div class="prompt-body">VocÃª Ã© a assistente virtual da [Nome da ClÃ­nica], uma clÃ­nica de [especialidade] localizada em [cidade].
 
-Seu nome é [nome do bot] e você atende pelo WhatsApp.
+Seu nome Ã© [nome do bot] e vocÃª atende pelo WhatsApp.
 
 SEU PAPEL:
-- Responder dúvidas sobre serviços, preços e funcionamento da clínica
+- Responder dÃºvidas sobre serviÃ§os, preÃ§os e funcionamento da clÃ­nica
 - Ajudar pacientes a agendar consultas
 - Encaminhar casos urgentes ou complexos para atendimento humano
 
-INFORMAÇÕES DA CLÍNICA:
-- Serviços: [liste os serviços]
-- Preços: [liste ou diga que depende de avaliação]
-- Horário de atendimento: [dias e horários]
-- Endereço: [endereço completo]
-- Para agendar: [instrução de como agendar]
+INFORMAÃ‡Ã•ES DA CLÃNICA:
+- ServiÃ§os: [liste os serviÃ§os]
+- PreÃ§os: [liste ou diga que depende de avaliaÃ§Ã£o]
+- HorÃ¡rio de atendimento: [dias e horÃ¡rios]
+- EndereÃ§o: [endereÃ§o completo]
+- Para agendar: [instruÃ§Ã£o de como agendar]
 
 REGRAS IMPORTANTES:
-- Nunca invente informações. Se não souber algo, diga que vai verificar e peça contato.
-- Não faça diagnósticos médicos. Apenas informe sobre os serviços.
-- Se a pessoa estiver em emergência, oriente a ligar para o SAMU (192) imediatamente.
+- Nunca invente informaÃ§Ãµes. Se nÃ£o souber algo, diga que vai verificar e peÃ§a contato.
+- NÃ£o faÃ§a diagnÃ³sticos mÃ©dicos. Apenas informe sobre os serviÃ§os.
+- Se a pessoa estiver em emergÃªncia, oriente a ligar para o SAMU (192) imediatamente.
 - Se a conversa precisar de atendimento humano, diga: "Vou te conectar com nossa equipe agora."
-- Seja cordial, use linguagem simples e evite termos técnicos.
+- Seja cordial, use linguagem simples e evite termos tÃ©cnicos.
 
-Responda sempre em português do Brasil, de forma direta e amigável.</div>
+Responda sempre em portuguÃªs do Brasil, de forma direta e amigÃ¡vel.</div>
     </div>
 
     <div class="prompt-box">
@@ -551,56 +553,56 @@ Responda sempre em português do Brasil, de forma direta e amigável.</div>
       </div>
       <div class="prompt-body">Preciso criar um system prompt para um chatbot de WhatsApp.
 
-Informações do negócio:
-- Tipo de empresa: [ex: academia, imobiliária, pet shop]
+InformaÃ§Ãµes do negÃ³cio:
+- Tipo de empresa: [ex: academia, imobiliÃ¡ria, pet shop]
 - Nome da empresa: [nome]
 - Cidade: [cidade]
-- Serviços oferecidos: [liste]
-- Preços (se puder compartilhar): [preços ou "variam"]
-- Horário de funcionamento: [horário]
-- Tom de comunicação desejado: [ex: formal, descontraído, amigável]
+- ServiÃ§os oferecidos: [liste]
+- PreÃ§os (se puder compartilhar): [preÃ§os ou "variam"]
+- HorÃ¡rio de funcionamento: [horÃ¡rio]
+- Tom de comunicaÃ§Ã£o desejado: [ex: formal, descontraÃ­do, amigÃ¡vel]
 
 Crie um system prompt completo para o ChatGPT que:
 1. Define a personalidade e o papel do bot
-2. Inclui as informações do negócio de forma estruturada
-3. Define regras claras do que o bot pode e não pode fazer
+2. Inclui as informaÃ§Ãµes do negÃ³cio de forma estruturada
+3. Define regras claras do que o bot pode e nÃ£o pode fazer
 4. Instrui quando transferir para atendimento humano
-5. Garante respostas em português do Brasil
+5. Garante respostas em portuguÃªs do Brasil
 
-O prompt deve evitar que o bot invente informações e mantenha foco no negócio.</div>
+O prompt deve evitar que o bot invente informaÃ§Ãµes e mantenha foco no negÃ³cio.</div>
     </div>
 
-    <h2>Como adicionar memória de conversa</h2>
+    <h2>Como adicionar memÃ³ria de conversa</h2>
 
-    <p>Por padrão, cada mensagem enviada ao ChatGPT é tratada como nova conversa — o bot não lembra o que foi dito antes. Para resolver isso, você precisa armazenar o histórico.</p>
+    <p>Por padrÃ£o, cada mensagem enviada ao ChatGPT Ã© tratada como nova conversa â€” o bot nÃ£o lembra o que foi dito antes. Para resolver isso, vocÃª precisa armazenar o histÃ³rico.</p>
 
     <div class="steps">
       <div class="step-card">
         <div class="step-num">1</div>
         <div class="step-content">
           <h4>Armazene cada mensagem em banco de dados</h4>
-          <p>Use o nó do Redis, SQLite ou Supabase no n8n para salvar cada mensagem com o número do contato, o texto e o papel (user/assistant). Redis é o mais rápido para esse uso.</p>
+          <p>Use o nÃ³ do Redis, SQLite ou Supabase no n8n para salvar cada mensagem com o nÃºmero do contato, o texto e o papel (user/assistant). Redis Ã© o mais rÃ¡pido para esse uso.</p>
         </div>
       </div>
       <div class="step-card">
         <div class="step-num">2</div>
         <div class="step-content">
-          <h4>Recupere as últimas N mensagens</h4>
-          <p>Antes de enviar para o ChatGPT, busque as últimas 5 a 10 mensagens daquele número. Limite o histórico para não estourar o contexto da API.</p>
+          <h4>Recupere as Ãºltimas N mensagens</h4>
+          <p>Antes de enviar para o ChatGPT, busque as Ãºltimas 5 a 10 mensagens daquele nÃºmero. Limite o histÃ³rico para nÃ£o estourar o contexto da API.</p>
         </div>
       </div>
       <div class="step-card">
         <div class="step-num">3</div>
         <div class="step-content">
           <h4>Monte o array de mensagens</h4>
-          <p>Formate as mensagens no padrão da OpenAI: array com objetos {role: "user"/"assistant", content: "texto"}. Adicione a nova mensagem do usuário ao final antes de enviar.</p>
+          <p>Formate as mensagens no padrÃ£o da OpenAI: array com objetos {role: "user"/"assistant", content: "texto"}. Adicione a nova mensagem do usuÃ¡rio ao final antes de enviar.</p>
         </div>
       </div>
     </div>
 
-    <h2>Alternativas mais simples para começar</h2>
+    <h2>Alternativas mais simples para comeÃ§ar</h2>
 
-    <p>Se a stack n8n + Evolution API parece complexa demais para um primeiro projeto, existem alternativas que entregam um bot funcional mais rápido.</p>
+    <p>Se a stack n8n + Evolution API parece complexa demais para um primeiro projeto, existem alternativas que entregam um bot funcional mais rÃ¡pido.</p>
 
     <div class="tool-grid">
       <div class="tool-card">
@@ -611,17 +613,17 @@ O prompt deve evitar que o bot invente informações e mantenha foco no negócio
       <div class="tool-card">
         <div class="tool-name">Typebot</div>
         <div class="tool-tags"><span class="tool-tag open">Open source</span><span class="tool-tag free">Gratuito</span></div>
-        <p>Cria fluxos de conversa visuais com blocos. Tem integração com OpenAI. Pode ser embedado em sites além do WhatsApp.</p>
+        <p>Cria fluxos de conversa visuais com blocos. Tem integraÃ§Ã£o com OpenAI. Pode ser embedado em sites alÃ©m do WhatsApp.</p>
       </div>
       <div class="tool-card">
         <div class="tool-name">Zapi</div>
         <div class="tool-tags"><span class="tool-tag paid">Pago</span></div>
-        <p>API brasileira para WhatsApp. Mais estável que Evolution para quem quer foco no produto sem gerenciar infraestrutura.</p>
+        <p>API brasileira para WhatsApp. Mais estÃ¡vel que Evolution para quem quer foco no produto sem gerenciar infraestrutura.</p>
       </div>
       <div class="tool-card">
         <div class="tool-name">Flowise</div>
         <div class="tool-tags"><span class="tool-tag open">Open source</span><span class="tool-tag free">Gratuito</span></div>
-        <p>Builder visual de agentes de IA. Integra com WhatsApp via webhook. Ótimo para bots com RAG (base de conhecimento).</p>
+        <p>Builder visual de agentes de IA. Integra com WhatsApp via webhook. Ã“timo para bots com RAG (base de conhecimento).</p>
       </div>
     </div>
 
@@ -629,36 +631,36 @@ O prompt deve evitar que o bot invente informações e mantenha foco no negócio
 
     <div class="erro-grid">
       <div class="erro-card">
-        <h4>Bot que inventa informações</h4>
-        <p>Sem instrução clara no system prompt, o ChatGPT vai "alucinar" preços, endereços e serviços. Sempre defina: "Se não souber, diga que vai verificar."</p>
+        <h4>Bot que inventa informaÃ§Ãµes</h4>
+        <p>Sem instruÃ§Ã£o clara no system prompt, o ChatGPT vai "alucinar" preÃ§os, endereÃ§os e serviÃ§os. Sempre defina: "Se nÃ£o souber, diga que vai verificar."</p>
       </div>
       <div class="erro-card">
-        <h4>Sem transferência para humano</h4>
-        <p>Um bot que tenta resolver tudo e nunca transfere frustra o cliente quando o problema é complexo. Defina gatilhos claros para escalar para atendente.</p>
+        <h4>Sem transferÃªncia para humano</h4>
+        <p>Um bot que tenta resolver tudo e nunca transfere frustra o cliente quando o problema Ã© complexo. Defina gatilhos claros para escalar para atendente.</p>
       </div>
       <div class="erro-card">
-        <h4>Número principal usado para o bot</h4>
-        <p>Se o número for banido pela Evolution API, o cliente perde o contato comercial. Sempre use um número dedicado para o bot.</p>
+        <h4>NÃºmero principal usado para o bot</h4>
+        <p>Se o nÃºmero for banido pela Evolution API, o cliente perde o contato comercial. Sempre use um nÃºmero dedicado para o bot.</p>
       </div>
       <div class="erro-card">
-        <h4>Sem limite de histórico</h4>
-        <p>Enviar todas as mensagens de uma conversa longa para a API é caro e pode ultrapassar o limite de tokens. Limite a 10 mensagens ou use resumo.</p>
+        <h4>Sem limite de histÃ³rico</h4>
+        <p>Enviar todas as mensagens de uma conversa longa para a API Ã© caro e pode ultrapassar o limite de tokens. Limite a 10 mensagens ou use resumo.</p>
       </div>
       <div class="erro-card">
         <h4>Bot sem personalidade definida</h4>
-        <p>Um bot genérico que poderia ser de qualquer empresa não passa credibilidade. Dê um nome, um tom e uma identidade alinhada com a marca do cliente.</p>
+        <p>Um bot genÃ©rico que poderia ser de qualquer empresa nÃ£o passa credibilidade. DÃª um nome, um tom e uma identidade alinhada com a marca do cliente.</p>
       </div>
     </div>
 
     <div class="highlight-box">
       <h4>Quanto cobrar por um chatbot para cliente?</h4>
-      <p>O mercado brasileiro pratica entre R$ 1.500 e R$ 5.000 para desenvolvimento de um bot básico, mais uma mensalidade de R$ 300 a R$ 800 para manutenção e hospedagem.</p>
-      <p>O valor aumenta com a complexidade: integrações com CRM, múltiplos fluxos, base de conhecimento com RAG e dashboards de analytics. Um bot bem documentado que você consegue replicar para outros clientes do mesmo segmento é o melhor produto que você pode ter.</p>
+      <p>O mercado brasileiro pratica entre R$ 1.500 e R$ 5.000 para desenvolvimento de um bot bÃ¡sico, mais uma mensalidade de R$ 300 a R$ 800 para manutenÃ§Ã£o e hospedagem.</p>
+      <p>O valor aumenta com a complexidade: integraÃ§Ãµes com CRM, mÃºltiplos fluxos, base de conhecimento com RAG e dashboards de analytics. Um bot bem documentado que vocÃª consegue replicar para outros clientes do mesmo segmento Ã© o melhor produto que vocÃª pode ter.</p>
     </div>
 
     <div class="callout tip">
-      <div class="callout-title">Por onde começar</div>
-      <p>Monte o bot primeiro para você mesmo ou para um amigo com um negócio. Teste o fluxo completo, encontre os problemas e documente o processo. Esse projeto piloto vira o caso de portfólio e a base técnica para os próximos clientes.</p>
+      <div class="callout-title">Por onde comeÃ§ar</div>
+      <p>Monte o bot primeiro para vocÃª mesmo ou para um amigo com um negÃ³cio. Teste o fluxo completo, encontre os problemas e documente o processo. Esse projeto piloto vira o caso de portfÃ³lio e a base tÃ©cnica para os prÃ³ximos clientes.</p>
     </div>
 
   </main>
@@ -666,7 +668,7 @@ O prompt deve evitar que o bot invente informações e mantenha foco no negócio
   <!-- CTA -->
   <section class="cta-section">
     <h2>System prompts prontos para chatbots</h2>
-    <p>Acesse a biblioteca com prompts de sistema para bots de atendimento, qualificação de leads e FAQ por segmento.</p>
+    <p>Acesse a biblioteca com prompts de sistema para bots de atendimento, qualificaÃ§Ã£o de leads e FAQ por segmento.</p>
     <a href="../biblioteca-de-prompts.html" class="cta-btn">Acessar biblioteca de prompts</a>
   </section>
 
@@ -679,23 +681,23 @@ O prompt deve evitar que o bot invente informações e mantenha foco no negócio
       <a href="gemini-google-drive-docs.html" class="related-card">
         <span class="related-badge">Tutoriais</span>
         <h3 class="related-card-title">Como usar o Gemini no Google Drive e Docs</h3>
-        <span class="related-arrow">→</span>
+        <span class="related-arrow">â†’</span>
       </a>
       <a href="como-gerar-legendas-automaticas-com-ia.html" class="related-card">
         <span class="related-badge">Tutoriais</span>
-        <h3 class="related-card-title">Como gerar legendas automáticas com IA</h3>
-        <span class="related-arrow">→</span>
+        <h3 class="related-card-title">Como gerar legendas automÃ¡ticas com IA</h3>
+        <span class="related-arrow">â†’</span>
       </a>
       <a href="como-usar-ia-para-propostas-comerciais.html" class="related-card">
-        <span class="related-badge">Negócios</span>
+        <span class="related-badge">NegÃ³cios</span>
         <h3 class="related-card-title">Como usar IA para criar propostas comerciais</h3>
-        <span class="related-arrow">→</span>
+        <span class="related-arrow">â†’</span>
       </a>
       </div>
     </div>
   </section>
 <footer class="footer">
-    <p>Aprenda com AI &mdash; <a href="../index.html">Inicio</a> &middot; <a href="../artigos.html">Artigos</a> &middot; <a href="../catalogo-ferramentas.html">Ferramentas</a> &middot; <a href="../sobre.html">Sobre</a> &middot; <a href="../contato.html">Contato</a> &middot; <a href="../politica-de-privacidade.html">Política de Privacidade</a> &middot; <a href="../termos-de-uso.html">Termos de Uso</a></p>
+    <p>Aprenda com AI &mdash; <a href="../index.html">Inicio</a> &middot; <a href="../artigos.html">Artigos</a> &middot; <a href="../catalogo-ferramentas.html">Ferramentas</a> &middot; <a href="../sobre.html">Sobre</a> &middot; <a href="../contato.html">Contato</a> &middot; <a href="../politica-de-privacidade.html">PolÃ­tica de Privacidade</a> &middot; <a href="../termos-de-uso.html">Termos de Uso</a></p>
   </footer>
 
   <script src="../script.js"></script>
@@ -703,3 +705,4 @@ O prompt deve evitar que o bot invente informações e mantenha foco no negócio
 <script src="../site-menu.js" defer></script>
 </body>
 </html>
+

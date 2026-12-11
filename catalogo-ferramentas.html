@@ -41,8 +41,19 @@
 		@keyframes enter { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
 		@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; } }
 	</style>
-  <link rel="icon" type="image/png" href="favicon.ico.png">
-<link rel="stylesheet" href="site-menu.css">
+	<link rel="stylesheet" href="style.css">
+	<style>
+		:root { color-scheme: dark; }
+		* { box-sizing: border-box; }
+		body { font-family: Manrope, sans-serif; }
+		.catalog-grid { background-image: linear-gradient(rgba(255,255,255,.02) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.02) 1px, transparent 1px); background-size: 42px 42px; mask-image: linear-gradient(to bottom, black, transparent 84%); }
+		.tool-card { animation: enter .35s ease-out both; }
+		.tool-card[hidden] { display: none; }
+		@keyframes enter { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+		@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; } }
+	</style>
+	<link rel="stylesheet" href="style.css">
+	<link rel="stylesheet" href="site-menu.css">
 </head>
 <body class="min-h-screen bg-void text-chalk antialiased">
 	<main class="relative min-h-screen overflow-hidden">
@@ -67,6 +78,14 @@
 				<p class="mb-4 flex items-center gap-3 font-mono text-[10px] uppercase tracking-[.17em] text-signal"><span class="h-px w-8 bg-signal"></span>Diretório e guia de ferramentas de IA</p>
 				<h1 class="text-4xl font-extrabold leading-[1.05] tracking-tight text-white sm:text-5xl lg:text-6xl">Ferramentas para transformar intenção em trabalho.</h1>
 				<p class="mt-5 max-w-2xl text-sm leading-7 text-quiet sm:text-base sm:leading-8">Um ponto de partida para estudantes e profissionais explorarem ferramentas de IA por tarefa, com uma indicação inicial de dificuldade para orientar os próximos passos.</p>
+			</div>
+
+			<div class="max-w-3xl mt-10 border border-white/10 bg-surface/60 p-5 sm:p-7 lg:p-9" style="background: rgba(23, 28, 26, 0.85); border-radius: 12px;">
+				<p class="font-mono text-[10px] uppercase tracking-[.16em] text-signal mb-3">O que este diretório oferece</p>
+				<p class="text-sm leading-7 text-quiet mb-4">Este catálogo reúne 8 ferramentas de IA organizadas por categoria: Automação, Criação de Conteúdo, Análise de Dados e Produtividade. Cada card mostra: o que a ferramenta faz, nível de dificuldade inicial (Iniciante, Intermediário, Avançado) e um link direto para um artigo ou guia prático no site com o passo a passo para começar a usar.</p>
+				<p class="text-sm leading-7 text-quiet mb-4"><strong>Como usar:</strong> use os botões de filtro (Todas, Automação, Criação de Conteúdo, Análise de Dados, Produtividade) para ver apenas as ferramentas da categoria que interessa. Clique em "Ver caso de uso" ou "Aprender a usar" para ir direto ao guia prático.</p>
+				<p class="text-sm leading-7 text-quiet mb-4"><strong>Para quem serve:</strong> estudantes que querem conhecer o ecossistema, profissionais que precisam escolher a ferramenta certa para uma tarefa específica e freelancers que querem ampliar o leque de ferramentas que dominam.</p>
+				<p class="text-sm leading-7 text-quiet"><strong>Exemplo prático:</strong> se você precisa automatizar fluxos entre sistemas, filtre por "Automação" e verá n8n (avançado, auto-hospedável) e Make (intermediário, visual). O link do n8n leva ao artigo "Como montar o primeiro fluxo de atendimento com IA" que ensina o passo a passo no n8n com WhatsApp e IA.</p>
 			</div>
 
 			<section class="mt-10 border-y border-white/10 py-5" aria-label="Filtrar ferramentas por categoria">
@@ -192,7 +211,7 @@
 			});
 		});
 	</script>
-<script src="cookie-consent.js" defer></script>
-<script src="site-menu.js" defer></script>
+	<script src="cookie-consent.js" defer></script>
+	<script src="site-menu.js" defer></script>
 </body>
 </html>

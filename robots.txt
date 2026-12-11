@@ -2,5 +2,8 @@ User-agent: *
 Allow: /
 Disallow: /obrigado.html
 Disallow: /404.html
+Disallow: /content/
+Disallow: /artigo-claude-estrategias.md
+Disallow: /artigo-dominando-claude-code.md
 
 Sitemap: https://aprendacomai.com/sitemap.xml

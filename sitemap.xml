@@ -102,22 +102,12 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://aprendacomai.com/artigos/historia-da-ia.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://aprendacomai.com/artigos/guia-claude-ia.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://aprendacomai.com/artigos/guia-completo-chatgpt.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://aprendacomai.com/artigos/chatgpt-vs-gemini-vs-claude.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

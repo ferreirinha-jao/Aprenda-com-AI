@@ -4,3 +4,8 @@ ErrorDocument 404 /404.html
 Redirect 301 /artigos/prompts-produtividade-trabalho.html /artigos/prompts-produtividade.html
 Redirect 301 /artigos/como-resumir-textos-com-ia.html /artigos/resumir-textos-ia.html
 Redirect 301 /artigos/o-assistente-de-ia-da-anthropic.html /artigos/guia-claude-ia.html
+Redirect 301 /artigos/chatgpt-do-zero-ao-uso-profissional.html /artigos/guia-completo-chatgpt.html
+
+# Artigos despublicados (redirecionamento permanente)
+Redirect 301 /artigos/chatgpt-vs-gemini-vs-claude.html /artigos/guia-completo-chatgpt.html
+Redirect 301 /artigos/historia-da-ia.html /artigos/o-que-sao-agentes-de-ia.html
